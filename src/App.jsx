@@ -5,7 +5,7 @@
 // import UseEffect from "./pages/UseEffect"
 // import UseEffetctEx from "./pages/UseEffectEx"
 
-import Home from "./pages/home"
+import Home from "./pages/Home.jsx";
 
 function App() {
   return (
